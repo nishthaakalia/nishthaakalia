@@ -31,6 +31,62 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 
 <div align="center"><img src="./assets/divider.svg" alt="Decorative divider of blue roses, blue nemophila flowers and sparkles" width="70%"/></div>
 
+## <img src="./assets/rose.png" height="24" alt="Blue rose icon"/> 🔬 Research Experience
+
+My research is on **machine learning that can be trusted**: auditing data for leakage, calibrating model confidence, testing whether explanations are faithful, and documenting results so they can be reproduced. The projects below were carried out during the joint **IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI &amp; ML**.
+
+### 🏛️ Research programme: IIT Ropar × NIELIT Ropar
+- **Completed** the joint 6-Month Industrial Training and Certification Program in Artificial Intelligence and Machine Learning, and **produced** the research projects and preprints below during it.
+- **Published 6 papers and preprints**: two peer-reviewed journal articles and four preprints on medical imaging, EEG seizure classification, cancer genomics, responsible AI and agricultural AI.
+
+### 🧠 Brain tumour MRI classification: leakage, calibration and explainability audit
+- **Audited** the Kaggle brain MRI dataset (7,200 slices) for near-duplicate leakage with MD5 hashes, 64-bit perceptual hashing (imagehash) and thumbnail correlation, and **removed 1,223 leakage-linked training images**.
+- **Built** an aspect-ratio-preserving preprocessing pipeline (ITU-R 601 greyscale, zero-padding, 224×224 bilinear resize, augmentation).
+- **Fine-tuned** an ImageNet-pretrained EfficientNet-B0 CNN (4.0M parameters) in PyTorch (timm) with AdamW and class weighting: **91.9% test accuracy, 0.919 macro-F1, 0.987 macro ROC-AUC**.
+- **Calibrated** the probabilities with temperature scaling (T = 1.91), reducing **ECE from 0.070 to 0.052**.
+- **Benchmarked 6 attribution methods** (Grad-CAM, Grad-CAM++, Integrated Gradients via Captum, occlusion, KernelSHAP, LIME) using deletion/insertion AUC and model-parameter randomisation sanity checks.
+- **Deployed** the model as a 16.0 MB ONNX file in an in-browser ONNX Runtime Web (WebAssembly) demo with exact gradient-free Grad-CAM, on-demand occlusion and calibrated uncertainty flagging.
+- Links: [Repository](https://github.com/nishthaakalia/brain-tumor-mri-classification) · [Live demo NEURO//SCAN](https://nishthaakalia.github.io/brain-tumor-mri-classification/) · [Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020) · [v2 white paper](https://github.com/nishthaakalia/brain-tumor-mri-classification/blob/main/v2/paper/brain_tumor_mri_white_paper.pdf)
+
+### ⚡ BEED EEG seizure-type classification: provenance audit and leakage-aware benchmark
+- **Co-authored** the preprint *Seizure Types or Recording Fingerprints? A Provenance Audit and Leakage-aware Benchmark of Classifiers on the Bangalore EEG Epilepsy Dataset*.
+- **Published** the research archive: the BEED data (8,000 rows, 4 classes of 2,000), the study pipeline, manuscripts, supplements and presentations, plus a reproducible quickstart and an interactive results explorer.
+- **Studied** the dataset's provenance (its healthy class matches Bonn EEG segments) and the temporal leakage caused by row-level random splits.
+- **Benchmarked** lightweight classifiers with leakage-aware protocols: blocked splits with purging, nested tuning, rolling-origin evaluation and cluster bootstrap. Key finding of the study: the primary model (LightGBM) reaches rolling-origin macro-F1 of **0.748 ± 0.080** (4 classes) and **0.677 ± 0.104** (3 seizure types), against about **0.98** on random splits.
+- Tools: Python, scikit-learn, LightGBM, XGBoost, SHAP.
+- Links: [Repository](https://github.com/nishthaakalia/beed-ml-study) · [Live results explorer](https://nishthaakalia.github.io/beed-ml-study/) · [Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139)
+
+### 🧬 Pan-Cancer tumour-type classification on TCGA RNA-Seq: conformal reliability
+- **Co-authored** the preprint *Leakage Hidden Behind the Ceiling? Equivalence, Conformal Reliability and Data Efficiency on the UCI TCGA Pan-Cancer RNA-Seq Dataset*.
+- **Published** the research archive with the 801 × 20,531 UCI TCGA gene-expression dataset (Git LFS), the study pipeline, manuscripts and supplementary material, plus a reproducible quickstart and an interactive results explorer.
+- **Examined** what near-perfect accuracy can and cannot show, through a leakage audit, model comparison with equivalence testing, calibration, conformal prediction and data-efficiency analyses. Key findings of the study:
+  - leaky gene selection changes accuracy by at most **0.29 point** on real labels;
+  - softmax conformal coverage is **89.6 / 94.7 / 99.4%** at 90 / 95 / 99% nominal;
+  - linear models reach **99.4%** macro-F1 with **10** training tumours per class.
+- Tools: Python, scikit-learn, LightGBM, conformal prediction.
+- Links: [Repository](https://github.com/nishthaakalia/pan-cancer-classification) · [Live results explorer](https://nishthaakalia.github.io/pan-cancer-classification/) · [Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)
+
+### ⚖️ Responsible AI framework: fairness, interpretability and governance (UCI Adult)
+- **Co-authored** a reproducible Responsible AI evaluation framework on the 48,842-instance UCI Adult dataset, with SHA-256 checksums for provenance and DPIA quasi-identifier mitigations.
+- **Evaluated** Logistic Regression, Random Forest, XGBoost (**0.869 test accuracy, 0.929 ROC-AUC**) and an MLP across 10 random seeds, with validation-frozen thresholds and stratified bootstrap confidence intervals; audited sex and intersectional disparities (DPD 0.231–0.262) and Fairlearn mitigation trade-offs.
+- **Contributed** the literature review, documentation and results validation for an explanation audit across SHAP, LIME and permutation importance (Spearman consistency 0.907–0.985).
+- **Mapped** NIST AI RMF 1.0, the OECD AI Principles, the EU AI Act and IEEE 7000-2021 onto 8 governance constructs.
+- Links: [Repository](https://github.com/nishthaakalia/responsible-ai-uci-adult) · [Preprint on Zenodo](https://zenodo.org/records/23959426)
+
+### 🌽 Punjab maize pest and disease management: comparative review of AI approaches
+- **Co-authored** the peer-reviewed review *From Rule-Based Systems to Retrieval-Augmented LLMs: A Comparative Review of AI Approaches for Maize Pest and Disease Management in Punjab*, published in *Cadernos de Pós-Graduação em Direito Político e Econômico*, 26(2), 1069–1092 (2026).
+- Link: [Journal article on CEA Press](https://ceapress.org/index.php/cpgdpe/article/view/428)
+
+### 🚁 Wind-aware multi-agent UAV pesticide application: exposure and occupational-health risk
+- **Co-authored** the peer-reviewed study *Wind-Aware Multi-Agent UAV Coordination for Targeted Pesticide Application: A Chemical Exposure and Occupational Health Risk Assessment for Fall Armyworm Management in Spring Maize, Punjab*, published in the *Journal of Chemical Health Risks*, 16(5) (2026).
+- Link: [Journal article on JCHR](https://jchr.org/index.php/JCHR/article/view/16788)
+
+### 🤖 Agentic Engineering Ebook
+- **Contributed** to *Agentic Engineering: Building Secure, Human-Centered SaaS with AI Tools*, a practical book in notebook form on specifying, generating, verifying and refining multi-tenant SaaS when coding agents write most of the code.
+- Link: [Repository](https://github.com/nishthaakalia/Agentic-Engineering-Ebook)
+
+<div align="center"><img src="./assets/divider.svg" alt="Decorative divider of blue roses, blue nemophila flowers and sparkles" width="70%"/></div>
+
 ## <img src="./assets/rose.png" height="24" alt="Blue rose icon"/> Core skills
 
 | Area | Skills |

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 36" width="1000" height="36" role="img" aria-label="Section divider">
+<style>.s{animation:sh 6s ease-in-out infinite}@keyframes sh{0%,100%{opacity:.5}50%{opacity:1}}</style>
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#E8B04A" stop-opacity="0"/><stop offset="1" stop-color="#E8B04A" stop-opacity=".85"/></linearGradient><linearGradient id="r" x1="0" x2="1"><stop offset="0" stop-color="#E8B04A" stop-opacity=".85"/><stop offset="1" stop-color="#E8B04A" stop-opacity="0"/></linearGradient></defs>
+<rect x="60" y="17" width="415" height="2" fill="url(#l)"/><rect x="525" y="17" width="415" height="2" fill="url(#r)"/>
+<g transform="translate(500 18)"><path d="M-9 9 V-1 a9 9 0 0 1 18 0 V9 Z" fill="#0F1B3D" stroke="#E8B04A" stroke-width="2"/><path d="M-26 0 L-18 0 M18 0 L26 0" stroke="#9E1B32" stroke-width="2.4" stroke-linecap="round"/><circle class="s" cx="0" cy="-1" r="2.6" fill="#F5C26B"/></g>
+</svg>

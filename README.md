@@ -17,6 +17,9 @@ Joint Certificate Programme in AI &amp; ML (IIT Ropar × NIELIT Ropar) · Chandi
 [![AI Orchestrator](https://img.shields.io/badge/AI-Orchestrator-2E4FA8?style=for-the-badge&logo=cursor&logoColor=white)](#agentic-ai-coding-tools)
 [![Agentic AI Engineer](https://img.shields.io/badge/Agentic%20AI-Engineer-0F1B3D?style=for-the-badge&logo=google&logoColor=E8B04A)](#agentic-ai-coding-tools)
 
+[![Download Nishtha Kalia's CV (PDF)](https://img.shields.io/badge/Download%20CV-0F1B3D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDN2MTFtMCAwbC00LTRtNCA0bDQtNE01IDE3djJhMSAxIDAgMDAxIDFoMTJhMSAxIDAgMDAxLTF2LTIiIHN0cm9rZT0iI0U4QjA0QSIgc3Ryb2tlLXdpZHRoPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==)](https://nishthaakalia.github.io/assets/docs/Nishtha_Kalia_CV.pdf)
+[![Download Nishtha Kalia's cover letter (PDF)](https://img.shields.io/badge/Cover%20Letter-0F1B3D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDN2MTFtMCAwbC00LTRtNCA0bDQtNE01IDE3djJhMSAxIDAgMDAxIDFoMTJhMSAxIDAgMDAxLTF2LTIiIHN0cm9rZT0iI0U4QjA0QSIgc3Ryb2tlLXdpZHRoPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==)](https://nishthaakalia.github.io/assets/docs/Nishtha_Kalia_Cover_Letter.pdf)
+
 <img src="./assets/metrics.svg" alt="Key results: 91.9% test accuracy, 0.987 macro ROC-AUC, ECE reduced from 0.070 to 0.052, 1,223 leakage-linked images removed, 6 papers and preprints" width="100%">
 
 </div>
@@ -342,6 +345,8 @@ My research is on **machine learning that can be trusted**: auditing data for le
 [![Nishtha Kalia's ORCID profile 0009-0006-7522-1221](https://img.shields.io/badge/ORCID-0009--0006--7522--1221-1F3A8A?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-7522-1221)
 [![Nishtha Kalia on LinkedIn](https://img.shields.io/badge/LinkedIn-nishthaakalia-0F1B3D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishthaakalia)
 [![Nishtha Kalia on GitHub](https://img.shields.io/badge/GitHub-nishthaakalia-0F1B3D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nishthaakalia)
+[![Download Nishtha Kalia's CV (PDF)](https://img.shields.io/badge/Download%20CV-0F1B3D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDN2MTFtMCAwbC00LTRtNCA0bDQtNE01IDE3djJhMSAxIDAgMDAxIDFoMTJhMSAxIDAgMDAxLTF2LTIiIHN0cm9rZT0iI0U4QjA0QSIgc3Ryb2tlLXdpZHRoPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==)](https://nishthaakalia.github.io/assets/docs/Nishtha_Kalia_CV.pdf)
+[![Download Nishtha Kalia's cover letter (PDF)](https://img.shields.io/badge/Cover%20Letter-0F1B3D?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDN2MTFtMCAwbC00LTRtNCA0bDQtNE01IDE3djJhMSAxIDAgMDAxIDFoMTJhMSAxIDAgMDAxLTF2LTIiIHN0cm9rZT0iI0U4QjA0QSIgc3Ryb2tlLXdpZHRoPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==)](https://nishthaakalia.github.io/assets/docs/Nishtha_Kalia_Cover_Letter.pdf)
 
 <a href="https://nishthaakalia.github.io/"><img src="./assets/footer.svg" alt="Nishtha Kalia, Computer Vision and Deep Learning Engineer. nishthaakalia.github.io" width="100%"></a>
 

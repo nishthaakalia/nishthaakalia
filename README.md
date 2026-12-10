@@ -11,6 +11,11 @@ BCA graduate, Panjab University, Chandigarh · Joint Certificate Programme in AI
 [![NEURO//SCAN live demo](https://img.shields.io/badge/Live%20demo-NEURO%2F%2FSCAN-6495ED?style=for-the-badge&logo=githubpages&logoColor=white)](https://nishthaakalia.github.io/brain-tumor-mri-classification/)
 [![6 research papers and preprints](https://img.shields.io/badge/Research-6%20papers%20%26%20preprints-8FA8F0?style=for-the-badge&logo=googlescholar&logoColor=white)](#-publications-and-preprints)
 
+[![AI-Native](https://img.shields.io/badge/AI--Native-1E3A6E?style=for-the-badge&logo=openai&logoColor=white)](#--agentic-ai-coding-tools)
+[![Agentic Coding](https://img.shields.io/badge/Agentic-Coding-3E6FD8?style=for-the-badge&logo=anthropic&logoColor=white)](#--agentic-ai-coding-tools)
+[![AI Orchestrator](https://img.shields.io/badge/AI-Orchestrator-6495ED?style=for-the-badge&logo=cursor&logoColor=white)](#--agentic-ai-coding-tools)
+[![Agentic AI Engineer](https://img.shields.io/badge/Agentic%20AI-Engineer-8FA8F0?style=for-the-badge&logo=google&logoColor=white)](#--agentic-ai-coding-tools)
+
 </div>
 
 <div align="center"><img src="./assets/divider.svg" alt="Decorative divider of blue roses, blue nemophila flowers and sparkles" width="70%"/></div>
@@ -21,6 +26,8 @@ BCA graduate, Panjab University, Chandigarh · Joint Certificate Programme in AI
 
 I build **computer vision models that clinicians and engineers can trust**: clean, leakage-free data; calibrated CNNs; explanations that are actually tested; and fast, lightweight deployment.
 
+🤖 I am **AI-native** and use agentic AI coding tools extensively (Codex, Claude Code, Cursor, Devin and Google Antigravity), **orchestrating AI agents to build, test and ship my projects**.
+
 - 🧠 **Designed and trained** a leakage-aware, calibrated **EfficientNet-B0** brain tumour MRI classifier in **PyTorch (timm)**: **91.9% test accuracy, 0.919 macro-F1, 0.987 macro ROC-AUC**.
 - 🧹 **Audited 7,200 MRI slices** with MD5, 64-bit perceptual hashing and thumbnail correlation, removing **1,223 leakage-linked training images** before training.
 - 🌡️ **Calibrated** model confidence with temperature scaling (T = 1.91), cutting **ECE from 0.070 to 0.052**.
@@ -28,6 +35,20 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 - ⚡ **Deployed** the model as a **16 MB ONNX** file running **in the browser via ONNX Runtime Web (WebAssembly)** for low-latency, private inference.
 - 📄 **Published 6 AI/ML papers and preprints** on medical imaging, biomedical signals, genomics, responsible AI and agricultural AI.
 <br clear="right"/>
+
+<div align="center"><img src="./assets/divider.svg" alt="Decorative divider of blue roses, blue nemophila flowers and sparkles" width="70%"/></div>
+
+## <img src="./assets/rose.png" height="24" alt="Blue rose icon"/> 🤖 Agentic AI Coding Tools
+
+<div align="center">
+
+I am **AI-native** and use agentic AI coding tools extensively (Codex, Claude Code, Cursor, Devin and Google Antigravity), **orchestrating AI agents to build, test and ship my projects**.
+
+| ![Codex logo](./assets/tools/openai.svg) | ![Claude Code logo](./assets/tools/claude.svg) | ![Cursor logo](./assets/tools/cursor-light.svg#gh-light-mode-only)![Cursor logo](./assets/tools/cursor-dark.svg#gh-dark-mode-only) | ![Devin logo](./assets/tools/devin-light.svg#gh-light-mode-only)![Devin logo](./assets/tools/devin-dark.svg#gh-dark-mode-only) | ![Google Antigravity logo](./assets/tools/antigravity-light.svg#gh-light-mode-only)![Google Antigravity logo](./assets/tools/antigravity-dark.svg#gh-dark-mode-only) |
+|:---:|:---:|:---:|:---:|:---:|
+| **Codex**<br><sub>OpenAI</sub><br>⭐⭐⭐⭐⭐<br><sub>5/5 · personal rating</sub> | **Claude Code**<br><sub>Anthropic</sub><br>⭐⭐⭐⭐⭐<br><sub>5/5 · personal rating</sub> | **Cursor**<br><sub>Anysphere</sub><br>⭐⭐⭐⭐⭐<br><sub>5/5 · personal rating</sub> | **Devin**<br><sub>Cognition Labs</sub><br>⭐⭐⭐⭐⭐<br><sub>5/5 · personal rating</sub> | **Google Antigravity**<br><sub>Google</sub><br>⭐⭐⭐⭐⭐<br><sub>5/5 · personal rating</sub> |
+
+</div>
 
 <div align="center"><img src="./assets/divider.svg" alt="Decorative divider of blue roses, blue nemophila flowers and sparkles" width="70%"/></div>
 

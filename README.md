@@ -1,5 +1,6 @@
 <div align="center">
 
+<img src="./assets/headshot.png" width="180" alt="Nishtha Kalia"><br>
 ![Nishtha Kalia, Computer Vision and Deep Learning Engineer, Medical Imaging AI](./assets/header.svg)
 
 <h1>Nishtha Kalia — Computer Vision &amp; Deep Learning Engineer (Medical Imaging AI)</h1>

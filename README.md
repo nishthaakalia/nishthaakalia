@@ -81,6 +81,14 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 <a href="https://github.com/nishthaakalia/brain-tumor-mri-classification"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Brain tumour MRI classification repository"></a>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020"><img src="https://img.shields.io/badge/Preprint-1F3A8A?style=flat-square&logo=readthedocs&logoColor=white" alt="Brain tumour MRI preprint on SSRN"></a>
 </td>
+</tr>
+</table>
+
+
+## Research Projects
+
+<table>
+<tr>
 <td width="33%" valign="top" align="center">
 <a href="https://nishthaakalia.github.io/beed-ml-study/"><img src="./assets/projects/beed.jpg" alt="BEED ML Study: EEG seizure-type classification results explorer" width="100%"></a><br>
 <b><a href="https://github.com/nishthaakalia/beed-ml-study">BEED EEG seizure-type study</a></b><br>
@@ -97,8 +105,6 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 <a href="https://github.com/nishthaakalia/pan-cancer-classification"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Pan-cancer classification repository"></a>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178"><img src="https://img.shields.io/badge/Preprint-1F3A8A?style=flat-square&logo=readthedocs&logoColor=white" alt="Pan-cancer preprint on SSRN"></a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top" align="center">
 <a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="./assets/projects/potato-leaf-disease-yolo11.jpg" alt="Potato leaf disease YOLO11 explorer: test metrics and Grad-CAM gallery" width="100%"></a><br>
 <b><a href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11">Potato leaf disease classification (YOLO11)</a></b><br>
@@ -162,7 +168,7 @@ Independent, reproducible projects that demonstrate the skills from each role in
 | [**brain-tumor-mri-classification**](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Built a leakage-aware, calibrated and explainable **EfficientNet-B0** for 4-class brain tumour MRI classification: dataset de-duplication audit, aspect-ratio-preserving preprocessing pipeline (greyscale, zero-padding, 224×224 resize, augmentation), transfer learning, temperature scaling, 6 sanity-checked XAI methods, ONNX export and an in-browser demo | [Live demo](https://nishthaakalia.github.io/brain-tumor-mri-classification/) · [v2 white paper](https://github.com/nishthaakalia/brain-tumor-mri-classification/blob/main/v2/paper/brain_tumor_mri_white_paper.pdf) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020) |
 | [**beed-ml-study**](https://github.com/nishthaakalia/beed-ml-study) | Co-authored the preprint; published the research archive (data, code, manuscripts), a reproducible quickstart pipeline and an interactive results explorer for the provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset | [Live explorer](https://nishthaakalia.github.io/beed-ml-study/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) |
 | [**pan-cancer-classification**](https://github.com/nishthaakalia/pan-cancer-classification) | Co-authored the preprint; published the research archive (801 × 20,531 TCGA RNA-Seq, Git LFS), a reproducible quickstart pipeline and an interactive results explorer for leakage, equivalence, conformal reliability and data-efficiency analyses on multi-class pan-cancer tumour-type classification | [Live explorer](https://nishthaakalia.github.io/pan-cancer-classification/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) |
-| [**potato-leaf-disease-yolo11**](https://github.com/nishthaakalia/potato-leaf-disease-yolo11) | Fine-tuned **YOLO11n-cls** (Ultralytics) to classify potato leaves as early blight, late blight or healthy on the PlantVillage potato subset, with a dHash near-duplicate audit, stratified group split, **99.69% held-out test top-1 (322/323)**, Grad-CAM explanations and an interactive explorer; completed during the IIT Ropar × NIELIT Ropar programme | [Live explorer](https://nishthaakalia.github.io/potato-leaf-disease-yolo11/) |
+| [**potato-leaf-disease-yolo11**](https://github.com/nishthaakalia/potato-leaf-disease-yolo11) | Fine-tuned **YOLO11n-cls** (Ultralytics) to classify potato leaves as early blight, late blight or healthy on the PlantVillage potato subset, with a dHash near-duplicate audit, stratified group split, **99.69% held-out test top-1 (322/323)**, Grad-CAM explanations and an interactive explorer | [Live explorer](https://nishthaakalia.github.io/potato-leaf-disease-yolo11/) |
 | [**publisher-revenue-intelligence**](https://github.com/nishthaakalia/publisher-revenue-intelligence) | SQL KPI layer (SQLite, CTEs, window functions) on a clearly labelled synthetic ad-network ledger: publisher revenue, eCPM, fill rate, commission reconciliation that caught all 14 planted exceptions, MAD z-score revenue-anomaly detection and an executive dashboard; built to demonstrate the work from my AdTech operations internship | [Live dashboard](https://nishthaakalia.github.io/publisher-revenue-intelligence/) |
 | [**market-trend-intelligence**](https://github.com/nishthaakalia/market-trend-intelligence) | Market and competitor trend analysis of 24 products in 5 startup markets from public Wikimedia pageviews (327M views, 2021–2026): share of attention, YoY growth, momentum, seasonality and an auto-generated strategic brief; built to demonstrate the work from my content strategy internship | [Live dashboard](https://nishthaakalia.github.io/market-trend-intelligence/) |
 | [**client-portfolio-analytics**](https://github.com/nishthaakalia/client-portfolio-analytics) | pandas data validation of 1.07M public invoice lines (27.2% removed), RFM and k-means client segmentation, cohort retention, revenue concentration (Gini 0.74), an Excel report pack and Tableau-ready extracts; built to demonstrate the work from my creative strategy internship | [Live dashboard](https://nishthaakalia.github.io/client-portfolio-analytics/) |
@@ -191,13 +197,12 @@ I am **AI-native** and use agentic AI coding tools extensively (Codex, Claude Co
 
 ## Research Experience
 
-My research is on **machine learning that can be trusted**: auditing data for leakage, calibrating model confidence, testing whether explanations are faithful, and documenting results so they can be reproduced. The projects below were carried out during the joint **IIT Ropar × NIELIT Ropar 6-Month Industrial Training and Certification Program in AI &amp; ML**.
+My research is on **machine learning that can be trusted**: auditing data for leakage, calibrating model confidence, testing whether explanations are faithful, and documenting results so they can be reproduced.
 
 <sub>Expand a project below for the full details.</sub>
 
 ### Research programme: IIT Ropar × NIELIT Ropar
-- **Completed** the joint 6-Month Industrial Training and Certification Program in Artificial Intelligence and Machine Learning, and **produced** the research projects and preprints below during it.
-- **Published 6 papers and preprints**: two peer-reviewed journal articles and four preprints on medical imaging, EEG seizure classification, cancer genomics, responsible AI and agricultural AI.
+- **Completed** the joint 6-Month Industrial Training and Certification Program in Artificial Intelligence and Machine Learning. Programme project: [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification).
 
 <details open>
 <summary><b>Brain tumour MRI classification: leakage, calibration and explainability audit</b></summary>
@@ -211,6 +216,9 @@ My research is on **machine learning that can be trusted**: auditing data for le
 - Links: [Repository](https://github.com/nishthaakalia/brain-tumor-mri-classification) · [Live demo NEURO//SCAN](https://nishthaakalia.github.io/brain-tumor-mri-classification/) · [Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020) · [v2 white paper](https://github.com/nishthaakalia/brain-tumor-mri-classification/blob/main/v2/paper/brain_tumor_mri_white_paper.pdf)
 
 </details>
+
+### Independent research
+- **Published 6 papers and preprints**: two peer-reviewed journal articles and four preprints on medical imaging, EEG seizure classification, cancer genomics, responsible AI and agricultural AI.
 
 <details>
 <summary><b>Potato leaf disease classification with YOLO11</b></summary>
@@ -322,7 +330,7 @@ My research is on **machine learning that can be trusted**: auditing data for le
 
 ## Education
 
-- **Joint Certificate Programme in Artificial Intelligence and Machine Learning**, IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML); my research projects above were completed during this programme. Computer vision project from the programme: [potato-leaf-disease-yolo11](https://github.com/nishthaakalia/potato-leaf-disease-yolo11).
+- **Joint Certificate Programme in Artificial Intelligence and Machine Learning**, IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML). Programme project: [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification).
 - **Bachelor of Computer Applications (BCA)**, Mehr Chand Mahajan DAV College for Women, Panjab University, Chandigarh.
 
 

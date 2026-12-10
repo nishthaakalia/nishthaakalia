@@ -95,6 +95,15 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178"><img src="https://img.shields.io/badge/Preprint-1F3A8A?style=flat-square&logo=readthedocs&logoColor=white" alt="Pan-cancer preprint on SSRN"></a>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="./assets/projects/potato-leaf-disease-yolo11.jpg" alt="Potato leaf disease YOLO11 explorer: test metrics and Grad-CAM gallery" width="100%"></a><br>
+<b><a href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11">Potato leaf disease classification (YOLO11)</a></b><br>
+<sub>YOLO11n-cls on PlantVillage potato leaves · 99.69% held-out test top-1 · leakage-checked split · Grad-CAM</sub><br><br>
+<a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="https://img.shields.io/badge/Live%20explorer-E8B04A?style=flat-square&logo=githubpages&logoColor=0F1B3D" alt="Live Potato leaf disease classification (YOLO11)"></a>
+<a href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Potato leaf disease classification (YOLO11) repository"></a>
+</td>
+</tr>
 </table>
 
 <details>
@@ -105,10 +114,57 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 | [**brain-tumor-mri-classification**](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Built a leakage-aware, calibrated and explainable **EfficientNet-B0** for 4-class brain tumour MRI classification: dataset de-duplication audit, aspect-ratio-preserving preprocessing pipeline (greyscale, zero-padding, 224×224 resize, augmentation), transfer learning, temperature scaling, 6 sanity-checked XAI methods, ONNX export and an in-browser demo | [Live demo](https://nishthaakalia.github.io/brain-tumor-mri-classification/) · [v2 white paper](https://github.com/nishthaakalia/brain-tumor-mri-classification/blob/main/v2/paper/brain_tumor_mri_white_paper.pdf) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020) |
 | [**beed-ml-study**](https://github.com/nishthaakalia/beed-ml-study) | Co-authored the preprint; published the research archive (data, code, manuscripts), a reproducible quickstart pipeline and an interactive results explorer for the provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset | [Live explorer](https://nishthaakalia.github.io/beed-ml-study/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) |
 | [**pan-cancer-classification**](https://github.com/nishthaakalia/pan-cancer-classification) | Co-authored the preprint; published the research archive (801 × 20,531 TCGA RNA-Seq, Git LFS), a reproducible quickstart pipeline and an interactive results explorer for leakage, equivalence, conformal reliability and data-efficiency analyses on multi-class pan-cancer tumour-type classification | [Live explorer](https://nishthaakalia.github.io/pan-cancer-classification/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) |
+| [**potato-leaf-disease-yolo11**](https://github.com/nishthaakalia/potato-leaf-disease-yolo11) | Fine-tuned **YOLO11n-cls** (Ultralytics) to classify potato leaves as early blight, late blight or healthy on the PlantVillage potato subset, with a dHash near-duplicate audit, stratified group split, **99.69% held-out test top-1 (322/323)**, Grad-CAM explanations and an interactive explorer; completed during the IIT Ropar × NIELIT Ropar programme | [Live explorer](https://nishthaakalia.github.io/potato-leaf-disease-yolo11/) |
+| [**publisher-revenue-intelligence**](https://github.com/nishthaakalia/publisher-revenue-intelligence) | SQL KPI layer (SQLite, CTEs, window functions) on a clearly labelled synthetic ad-network ledger: publisher revenue, eCPM, fill rate, commission reconciliation that caught all 14 planted exceptions, MAD z-score revenue-anomaly detection and an executive dashboard; built to demonstrate the work from my AdTech operations internship | [Live dashboard](https://nishthaakalia.github.io/publisher-revenue-intelligence/) |
+| [**market-trend-intelligence**](https://github.com/nishthaakalia/market-trend-intelligence) | Market and competitor trend analysis of 24 products in 5 startup markets from public Wikimedia pageviews (327M views, 2021–2026): share of attention, YoY growth, momentum, seasonality and an auto-generated strategic brief; built to demonstrate the work from my content strategy internship | [Live dashboard](https://nishthaakalia.github.io/market-trend-intelligence/) |
+| [**client-portfolio-analytics**](https://github.com/nishthaakalia/client-portfolio-analytics) | pandas data validation of 1.07M public invoice lines (27.2% removed), RFM and k-means client segmentation, cohort retention, revenue concentration (Gini 0.74), an Excel report pack and Tableau-ready extracts; built to demonstrate the work from my creative strategy internship | [Live dashboard](https://nishthaakalia.github.io/client-portfolio-analytics/) |
+| [**social-campaign-analytics**](https://github.com/nishthaakalia/social-campaign-analytics) | Campaign performance analysis of 500 public brand posts: engagement, timing, paid vs organic uplift with bootstrap CIs and a cross-validated engagement model (ROC-AUC 0.752); built to demonstrate the work from my social media internship | [Live dashboard](https://nishthaakalia.github.io/social-campaign-analytics/) |
 | [**responsible-ai-uci-adult**](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Co-authored a reproducible Responsible AI evaluation framework on the 48,842-instance UCI Adult dataset: multi-model fairness audit across 10 seeds with bootstrap CIs, SHAP/LIME/permutation explanation audit (Spearman consistency 0.907–0.985), governance crosswalk (NIST AI RMF, OECD, EU AI Act, IEEE 7000); I contributed the literature review, documentation and results validation | [Repository](https://github.com/nishthaakalia/responsible-ai-uci-adult) · [Zenodo](https://zenodo.org/records/23959426) |
 | [**Agentic-Engineering-Ebook**](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | Contributor to *Agentic Engineering: Building Secure, Human-Centered SaaS with AI Tools*, a practical notebook-book on building multi-tenant SaaS with AI coding agents | [Repository](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) |
 
 </details>
+
+
+<div align="center"><img src="./assets/divider.svg" alt="" width="100%"></div>
+
+## Industry Experience Projects
+
+Independent, reproducible projects that demonstrate the skills from each role in my internship experience. Each one uses public data or clearly labelled synthetic data, never client or employer data, and every number comes from running the code. Each repository has a one-command run, tests and a live dashboard.
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://nishthaakalia.github.io/publisher-revenue-intelligence/"><img src="./assets/projects/publisher-revenue-intelligence.jpg" alt="Publisher revenue and commission intelligence dashboard" width="100%"></a><br>
+<b><a href="https://github.com/nishthaakalia/publisher-revenue-intelligence">Publisher revenue &amp; commission intelligence</a></b><br>
+<sub><i>Skills from: Pantech ZS · AdTech operations</i><br>SQL KPIs, commission reconciliation and revenue-anomaly detection on a synthetic ad-network ledger</sub><br><br>
+<a href="https://nishthaakalia.github.io/publisher-revenue-intelligence/"><img src="https://img.shields.io/badge/Live%20dashboard-E8B04A?style=flat-square&logo=githubpages&logoColor=0F1B3D" alt="Live Publisher revenue &amp; commission intelligence"></a>
+<a href="https://github.com/nishthaakalia/publisher-revenue-intelligence"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Publisher revenue &amp; commission intelligence repository"></a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://nishthaakalia.github.io/market-trend-intelligence/"><img src="./assets/projects/market-trend-intelligence.jpg" alt="Market and competitor trend intelligence dashboard" width="100%"></a><br>
+<b><a href="https://github.com/nishthaakalia/market-trend-intelligence">Market &amp; competitor trend intelligence</a></b><br>
+<sub><i>Skills from: Elation · content strategy</i><br>Share of attention and growth for 24 products in 5 markets from public Wikimedia pageviews</sub><br><br>
+<a href="https://nishthaakalia.github.io/market-trend-intelligence/"><img src="https://img.shields.io/badge/Live%20dashboard-E8B04A?style=flat-square&logo=githubpages&logoColor=0F1B3D" alt="Live Market &amp; competitor trend intelligence"></a>
+<a href="https://github.com/nishthaakalia/market-trend-intelligence"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Market &amp; competitor trend intelligence repository"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://nishthaakalia.github.io/client-portfolio-analytics/"><img src="./assets/projects/client-portfolio-analytics.jpg" alt="Client portfolio analytics dashboard" width="100%"></a><br>
+<b><a href="https://github.com/nishthaakalia/client-portfolio-analytics">Client portfolio analytics</a></b><br>
+<sub><i>Skills from: Porcellia · creative strategy</i><br>pandas validation, RFM and k-means segmentation, cohort retention on 1.07M public invoice lines</sub><br><br>
+<a href="https://nishthaakalia.github.io/client-portfolio-analytics/"><img src="https://img.shields.io/badge/Live%20dashboard-E8B04A?style=flat-square&logo=githubpages&logoColor=0F1B3D" alt="Live Client portfolio analytics"></a>
+<a href="https://github.com/nishthaakalia/client-portfolio-analytics"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Client portfolio analytics repository"></a>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://nishthaakalia.github.io/social-campaign-analytics/"><img src="./assets/projects/social-campaign-analytics.jpg" alt="Social campaign performance analytics dashboard" width="100%"></a><br>
+<b><a href="https://github.com/nishthaakalia/social-campaign-analytics">Social campaign performance analytics</a></b><br>
+<sub><i>Skills from: Social Zappy · social media</i><br>Engagement, paid vs organic uplift and a cross-validated engagement model on 500 public posts</sub><br><br>
+<a href="https://nishthaakalia.github.io/social-campaign-analytics/"><img src="https://img.shields.io/badge/Live%20dashboard-E8B04A?style=flat-square&logo=githubpages&logoColor=0F1B3D" alt="Live Social campaign performance analytics"></a>
+<a href="https://github.com/nishthaakalia/social-campaign-analytics"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Social campaign performance analytics repository"></a>
+</td>
+</tr>
+</table>
 
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%"></div>
@@ -148,6 +204,16 @@ My research is on **machine learning that can be trusted**: auditing data for le
 - **Benchmarked 6 attribution methods** (Grad-CAM, Grad-CAM++, Integrated Gradients via Captum, occlusion, KernelSHAP, LIME) using deletion/insertion AUC and model-parameter randomisation sanity checks.
 - **Deployed** the model as a 16.0 MB ONNX file in an in-browser ONNX Runtime Web (WebAssembly) demo with exact gradient-free Grad-CAM, on-demand occlusion and calibrated uncertainty flagging.
 - Links: [Repository](https://github.com/nishthaakalia/brain-tumor-mri-classification) · [Live demo NEURO//SCAN](https://nishthaakalia.github.io/brain-tumor-mri-classification/) · [Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020) · [v2 white paper](https://github.com/nishthaakalia/brain-tumor-mri-classification/blob/main/v2/paper/brain_tumor_mri_white_paper.pdf)
+
+</details>
+
+<details>
+<summary><b>Potato leaf disease classification with YOLO11</b></summary>
+
+- **Fine-tuned** an ImageNet-pretrained YOLO11n-cls (Ultralytics) to classify PlantVillage potato leaves as early blight, late blight or healthy (2,152 images).
+- **Audited** the images for near-duplicates with 64-bit difference hashing and used a stratified group split (70/15/15) so that no near-duplicate group crosses splits.
+- **Reached 99.69% held-out test top-1 (322 of 323) and 0.998 macro-F1**, at 4.5 ms per image on CPU; explained the predictions with Grad-CAM.
+- Links: [Repository](https://github.com/nishthaakalia/potato-leaf-disease-yolo11) · [Live explorer](https://nishthaakalia.github.io/potato-leaf-disease-yolo11/)
 
 </details>
 
@@ -244,14 +310,14 @@ My research is on **machine learning that can be trusted**: auditing data for le
 
 ## Experience
 
-- **Account Management and AdTech Operations Intern**, Pantech ZS (Mar 2026 – Jun 2026): SQL analysis of operational KPIs, campaign performance and publisher revenue; built a Power BI *Publisher Revenue &amp; Commission Intelligence Dashboard* with executive-ready reports for 50+ unicorns.
-- **Content Strategist Intern**, Elation (Jan 2026 – Feb 2026): market, competitor and campaign-performance analysis, research reports and strategic briefs for 12+ startups.
-- **Creative Strategist Intern**, Porcellia (Nov 2025 – Jan 2026): cleaned and validated client portfolio data with Python (pandas) and Excel; built an interactive Tableau *Client Portfolio Analysis Dashboard* for 20+ Indian clients.
-- **Social Media Manager Intern**, Social Zappy (Aug 2025 – Sep 2025): research, data analysis and reporting for 10+ global client engagements.
+- **Account Management and AdTech Operations Intern**, Pantech ZS (Mar 2026 – Jun 2026): SQL analysis of operational KPIs, campaign performance and publisher revenue; built a Power BI *Publisher Revenue &amp; Commission Intelligence Dashboard* with executive-ready reports for 50+ unicorns. Related project: [publisher-revenue-intelligence](https://github.com/nishthaakalia/publisher-revenue-intelligence) · [live dashboard](https://nishthaakalia.github.io/publisher-revenue-intelligence/).
+- **Content Strategist Intern**, Elation (Jan 2026 – Feb 2026): market, competitor and campaign-performance analysis, research reports and strategic briefs for 12+ startups. Related project: [market-trend-intelligence](https://github.com/nishthaakalia/market-trend-intelligence) · [live dashboard](https://nishthaakalia.github.io/market-trend-intelligence/).
+- **Creative Strategist Intern**, Porcellia (Nov 2025 – Jan 2026): cleaned and validated client portfolio data with Python (pandas) and Excel; built an interactive Tableau *Client Portfolio Analysis Dashboard* for 20+ Indian clients. Related project: [client-portfolio-analytics](https://github.com/nishthaakalia/client-portfolio-analytics) · [live dashboard](https://nishthaakalia.github.io/client-portfolio-analytics/).
+- **Social Media Manager Intern**, Social Zappy (Aug 2025 – Sep 2025): research, data analysis and reporting for 10+ global client engagements. Related project: [social-campaign-analytics](https://github.com/nishthaakalia/social-campaign-analytics) · [live dashboard](https://nishthaakalia.github.io/social-campaign-analytics/).
 
 ## Education
 
-- **Joint Certificate Programme in Artificial Intelligence and Machine Learning**, IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML); my research projects above were completed during this programme.
+- **Joint Certificate Programme in Artificial Intelligence and Machine Learning**, IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML); my research projects above were completed during this programme. Computer vision project from the programme: [potato-leaf-disease-yolo11](https://github.com/nishthaakalia/potato-leaf-disease-yolo11).
 - **Bachelor of Computer Applications (BCA)**, Mehr Chand Mahajan DAV College for Women, Panjab University, Chandigarh.
 
 

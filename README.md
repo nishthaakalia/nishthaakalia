@@ -69,7 +69,9 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%"></div>
 
-## Projects done in Joint Certificate Programme in AI & ML (IIT Ropar × NIELIT Ropar)
+## Joint Certificate Programme in AI & ML (IIT Ropar × NIELIT Ropar)
+
+### Capstone Project
 
 <table>
 <tr>
@@ -84,11 +86,17 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 </tr>
 </table>
 
-
-## Research Projects
+### Also built during the course
 
 <table>
 <tr>
+<td width="33%" valign="top" align="center">
+<a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="./assets/projects/potato-leaf-disease-yolo11.jpg" alt="Potato leaf disease YOLO11 explorer: test metrics and Grad-CAM gallery" width="100%"></a><br>
+<b><a href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11">Potato leaf disease classification (YOLO11)</a></b><br>
+<sub>YOLO11n-cls on PlantVillage potato leaves · 99.69% held-out test top-1 · leakage-checked split · Grad-CAM</sub><br><br>
+<a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="https://img.shields.io/badge/Live%20explorer-E8B04A?style=flat-square&logo=githubpages&logoColor=0F1B3D" alt="Live Potato leaf disease classification (YOLO11)"></a>
+<a href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Potato leaf disease classification (YOLO11) repository"></a>
+</td>
 <td width="33%" valign="top" align="center">
 <a href="https://nishthaakalia.github.io/beed-ml-study/"><img src="./assets/projects/beed.jpg" alt="BEED ML Study: EEG seizure-type classification results explorer" width="100%"></a><br>
 <b><a href="https://github.com/nishthaakalia/beed-ml-study">BEED EEG seizure-type study</a></b><br>
@@ -105,20 +113,10 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 <a href="https://github.com/nishthaakalia/pan-cancer-classification"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Pan-cancer classification repository"></a>
 <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178"><img src="https://img.shields.io/badge/Preprint-1F3A8A?style=flat-square&logo=readthedocs&logoColor=white" alt="Pan-cancer preprint on SSRN"></a>
 </td>
-<td width="33%" valign="top" align="center">
-<a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="./assets/projects/potato-leaf-disease-yolo11.jpg" alt="Potato leaf disease YOLO11 explorer: test metrics and Grad-CAM gallery" width="100%"></a><br>
-<b><a href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11">Potato leaf disease classification (YOLO11)</a></b><br>
-<sub>YOLO11n-cls on PlantVillage potato leaves · 99.69% held-out test top-1 · leakage-checked split · Grad-CAM</sub><br><br>
-<a href="https://nishthaakalia.github.io/potato-leaf-disease-yolo11/"><img src="https://img.shields.io/badge/Live%20explorer-E8B04A?style=flat-square&logo=githubpages&logoColor=0F1B3D" alt="Live Potato leaf disease classification (YOLO11)"></a>
-<a href="https://github.com/nishthaakalia/potato-leaf-disease-yolo11"><img src="https://img.shields.io/badge/Code-0F1B3D?style=flat-square&logo=github&logoColor=white" alt="Potato leaf disease classification (YOLO11) repository"></a>
-</td>
 </tr>
 </table>
 
 
-
-
-<div align="center"><img src="./assets/divider.svg" alt="" width="100%"></div>
 
 ## Industry Experience Projects
 
@@ -202,7 +200,8 @@ My research is on **machine learning that can be trusted**: auditing data for le
 <sub>Expand a project below for the full details.</sub>
 
 ### Research programme: IIT Ropar × NIELIT Ropar
-- **Completed** the joint 6-Month Industrial Training and Certification Program in Artificial Intelligence and Machine Learning. Programme project: [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification).
+- **Completed** the joint 6-Month Industrial Training and Certification Program in Artificial Intelligence and Machine Learning.
+- **Capstone project:** [Brain tumour MRI classification: leakage-aware, calibrated, explainable](https://github.com/nishthaakalia/brain-tumor-mri-classification) ([live demo](https://nishthaakalia.github.io/brain-tumor-mri-classification/)).
 
 <details open>
 <summary><b>Brain tumour MRI classification: leakage, calibration and explainability audit</b></summary>
@@ -217,8 +216,7 @@ My research is on **machine learning that can be trusted**: auditing data for le
 
 </details>
 
-### Independent research
-- **Published 6 papers and preprints**: two peer-reviewed journal articles and four preprints on medical imaging, EEG seizure classification, cancer genomics, responsible AI and agricultural AI.
+### Also built during the course
 
 <details>
 <summary><b>Potato leaf disease classification with YOLO11</b></summary>
@@ -255,6 +253,9 @@ My research is on **machine learning that can be trusted**: auditing data for le
 - Links: [Repository](https://github.com/nishthaakalia/pan-cancer-classification) · [Live results explorer](https://nishthaakalia.github.io/pan-cancer-classification/) · [Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178)
 
 </details>
+
+### Independent research
+- **Published 6 papers and preprints**: two peer-reviewed journal articles and four preprints on medical imaging, EEG seizure classification, cancer genomics, responsible AI and agricultural AI.
 
 <details>
 <summary><b>Responsible AI framework: fairness, interpretability and governance (UCI Adult)</b></summary>
@@ -330,7 +331,7 @@ My research is on **machine learning that can be trusted**: auditing data for le
 
 ## Education
 
-- **Joint Certificate Programme in Artificial Intelligence and Machine Learning**, IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML). Programme project: [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification).
+- **Joint Certificate Programme in Artificial Intelligence and Machine Learning**, IIT Ropar × NIELIT Ropar (6-Month Industrial Training and Certification Program in AI &amp; ML). **Capstone project:** [Brain tumour MRI classification: leakage-aware, calibrated, explainable](https://github.com/nishthaakalia/brain-tumor-mri-classification) ([live demo](https://nishthaakalia.github.io/brain-tumor-mri-classification/)). **Also built during the course:** [Potato leaf disease classification with YOLO11](https://github.com/nishthaakalia/potato-leaf-disease-yolo11), [BEED EEG seizure-type study](https://github.com/nishthaakalia/beed-ml-study), [Pan-cancer tumour-type classification](https://github.com/nishthaakalia/pan-cancer-classification).
 - **Bachelor of Computer Applications (BCA)**, Mehr Chand Mahajan DAV College for Women, Panjab University, Chandigarh.
 
 

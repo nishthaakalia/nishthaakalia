@@ -66,7 +66,7 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%"></div>
 
-## Projects
+## Projects done in Joint Certificate Programme in AI & ML (IIT Ropar × NIELIT Ropar)
 
 <table>
 <tr>
@@ -106,23 +106,7 @@ I build **computer vision models that clinicians and engineers can trust**: clea
 </tr>
 </table>
 
-<details>
-<summary><b>All repositories and what I did in each</b></summary>
 
-| Project | What I did | Links |
-|---|---|---|
-| [**brain-tumor-mri-classification**](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Built a leakage-aware, calibrated and explainable **EfficientNet-B0** for 4-class brain tumour MRI classification: dataset de-duplication audit, aspect-ratio-preserving preprocessing pipeline (greyscale, zero-padding, 224×224 resize, augmentation), transfer learning, temperature scaling, 6 sanity-checked XAI methods, ONNX export and an in-browser demo | [Live demo](https://nishthaakalia.github.io/brain-tumor-mri-classification/) · [v2 white paper](https://github.com/nishthaakalia/brain-tumor-mri-classification/blob/main/v2/paper/brain_tumor_mri_white_paper.pdf) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020) |
-| [**beed-ml-study**](https://github.com/nishthaakalia/beed-ml-study) | Co-authored the preprint; published the research archive (data, code, manuscripts), a reproducible quickstart pipeline and an interactive results explorer for the provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset | [Live explorer](https://nishthaakalia.github.io/beed-ml-study/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) |
-| [**pan-cancer-classification**](https://github.com/nishthaakalia/pan-cancer-classification) | Co-authored the preprint; published the research archive (801 × 20,531 TCGA RNA-Seq, Git LFS), a reproducible quickstart pipeline and an interactive results explorer for leakage, equivalence, conformal reliability and data-efficiency analyses on multi-class pan-cancer tumour-type classification | [Live explorer](https://nishthaakalia.github.io/pan-cancer-classification/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) |
-| [**potato-leaf-disease-yolo11**](https://github.com/nishthaakalia/potato-leaf-disease-yolo11) | Fine-tuned **YOLO11n-cls** (Ultralytics) to classify potato leaves as early blight, late blight or healthy on the PlantVillage potato subset, with a dHash near-duplicate audit, stratified group split, **99.69% held-out test top-1 (322/323)**, Grad-CAM explanations and an interactive explorer; completed during the IIT Ropar × NIELIT Ropar programme | [Live explorer](https://nishthaakalia.github.io/potato-leaf-disease-yolo11/) |
-| [**publisher-revenue-intelligence**](https://github.com/nishthaakalia/publisher-revenue-intelligence) | SQL KPI layer (SQLite, CTEs, window functions) on a clearly labelled synthetic ad-network ledger: publisher revenue, eCPM, fill rate, commission reconciliation that caught all 14 planted exceptions, MAD z-score revenue-anomaly detection and an executive dashboard; built to demonstrate the work from my AdTech operations internship | [Live dashboard](https://nishthaakalia.github.io/publisher-revenue-intelligence/) |
-| [**market-trend-intelligence**](https://github.com/nishthaakalia/market-trend-intelligence) | Market and competitor trend analysis of 24 products in 5 startup markets from public Wikimedia pageviews (327M views, 2021–2026): share of attention, YoY growth, momentum, seasonality and an auto-generated strategic brief; built to demonstrate the work from my content strategy internship | [Live dashboard](https://nishthaakalia.github.io/market-trend-intelligence/) |
-| [**client-portfolio-analytics**](https://github.com/nishthaakalia/client-portfolio-analytics) | pandas data validation of 1.07M public invoice lines (27.2% removed), RFM and k-means client segmentation, cohort retention, revenue concentration (Gini 0.74), an Excel report pack and Tableau-ready extracts; built to demonstrate the work from my creative strategy internship | [Live dashboard](https://nishthaakalia.github.io/client-portfolio-analytics/) |
-| [**social-campaign-analytics**](https://github.com/nishthaakalia/social-campaign-analytics) | Campaign performance analysis of 500 public brand posts: engagement, timing, paid vs organic uplift with bootstrap CIs and a cross-validated engagement model (ROC-AUC 0.752); built to demonstrate the work from my social media internship | [Live dashboard](https://nishthaakalia.github.io/social-campaign-analytics/) |
-| [**responsible-ai-uci-adult**](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Co-authored a reproducible Responsible AI evaluation framework on the 48,842-instance UCI Adult dataset: multi-model fairness audit across 10 seeds with bootstrap CIs, SHAP/LIME/permutation explanation audit (Spearman consistency 0.907–0.985), governance crosswalk (NIST AI RMF, OECD, EU AI Act, IEEE 7000); I contributed the literature review, documentation and results validation | [Repository](https://github.com/nishthaakalia/responsible-ai-uci-adult) · [Zenodo](https://zenodo.org/records/23959426) |
-| [**Agentic-Engineering-Ebook**](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | Contributor to *Agentic Engineering: Building Secure, Human-Centered SaaS with AI Tools*, a practical notebook-book on building multi-tenant SaaS with AI coding agents | [Repository](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) |
-
-</details>
 
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%"></div>
@@ -166,6 +150,24 @@ Independent, reproducible projects that demonstrate the skills from each role in
 </tr>
 </table>
 
+
+<details>
+<summary><b>All repositories and what I did in each</b></summary>
+
+| Project | What I did | Links |
+|---|---|---|
+| [**brain-tumor-mri-classification**](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Built a leakage-aware, calibrated and explainable **EfficientNet-B0** for 4-class brain tumour MRI classification: dataset de-duplication audit, aspect-ratio-preserving preprocessing pipeline (greyscale, zero-padding, 224×224 resize, augmentation), transfer learning, temperature scaling, 6 sanity-checked XAI methods, ONNX export and an in-browser demo | [Live demo](https://nishthaakalia.github.io/brain-tumor-mri-classification/) · [v2 white paper](https://github.com/nishthaakalia/brain-tumor-mri-classification/blob/main/v2/paper/brain_tumor_mri_white_paper.pdf) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020) |
+| [**beed-ml-study**](https://github.com/nishthaakalia/beed-ml-study) | Co-authored the preprint; published the research archive (data, code, manuscripts), a reproducible quickstart pipeline and an interactive results explorer for the provenance audit and leakage-aware benchmark of seizure-type classifiers on the Bangalore EEG Epilepsy Dataset | [Live explorer](https://nishthaakalia.github.io/beed-ml-study/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736139) |
+| [**pan-cancer-classification**](https://github.com/nishthaakalia/pan-cancer-classification) | Co-authored the preprint; published the research archive (801 × 20,531 TCGA RNA-Seq, Git LFS), a reproducible quickstart pipeline and an interactive results explorer for leakage, equivalence, conformal reliability and data-efficiency analyses on multi-class pan-cancer tumour-type classification | [Live explorer](https://nishthaakalia.github.io/pan-cancer-classification/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736178) |
+| [**potato-leaf-disease-yolo11**](https://github.com/nishthaakalia/potato-leaf-disease-yolo11) | Fine-tuned **YOLO11n-cls** (Ultralytics) to classify potato leaves as early blight, late blight or healthy on the PlantVillage potato subset, with a dHash near-duplicate audit, stratified group split, **99.69% held-out test top-1 (322/323)**, Grad-CAM explanations and an interactive explorer; completed during the IIT Ropar × NIELIT Ropar programme | [Live explorer](https://nishthaakalia.github.io/potato-leaf-disease-yolo11/) |
+| [**publisher-revenue-intelligence**](https://github.com/nishthaakalia/publisher-revenue-intelligence) | SQL KPI layer (SQLite, CTEs, window functions) on a clearly labelled synthetic ad-network ledger: publisher revenue, eCPM, fill rate, commission reconciliation that caught all 14 planted exceptions, MAD z-score revenue-anomaly detection and an executive dashboard; built to demonstrate the work from my AdTech operations internship | [Live dashboard](https://nishthaakalia.github.io/publisher-revenue-intelligence/) |
+| [**market-trend-intelligence**](https://github.com/nishthaakalia/market-trend-intelligence) | Market and competitor trend analysis of 24 products in 5 startup markets from public Wikimedia pageviews (327M views, 2021–2026): share of attention, YoY growth, momentum, seasonality and an auto-generated strategic brief; built to demonstrate the work from my content strategy internship | [Live dashboard](https://nishthaakalia.github.io/market-trend-intelligence/) |
+| [**client-portfolio-analytics**](https://github.com/nishthaakalia/client-portfolio-analytics) | pandas data validation of 1.07M public invoice lines (27.2% removed), RFM and k-means client segmentation, cohort retention, revenue concentration (Gini 0.74), an Excel report pack and Tableau-ready extracts; built to demonstrate the work from my creative strategy internship | [Live dashboard](https://nishthaakalia.github.io/client-portfolio-analytics/) |
+| [**social-campaign-analytics**](https://github.com/nishthaakalia/social-campaign-analytics) | Campaign performance analysis of 500 public brand posts: engagement, timing, paid vs organic uplift with bootstrap CIs and a cross-validated engagement model (ROC-AUC 0.752); built to demonstrate the work from my social media internship | [Live dashboard](https://nishthaakalia.github.io/social-campaign-analytics/) |
+| [**responsible-ai-uci-adult**](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Co-authored a reproducible Responsible AI evaluation framework on the 48,842-instance UCI Adult dataset: multi-model fairness audit across 10 seeds with bootstrap CIs, SHAP/LIME/permutation explanation audit (Spearman consistency 0.907–0.985), governance crosswalk (NIST AI RMF, OECD, EU AI Act, IEEE 7000); I contributed the literature review, documentation and results validation | [Repository](https://github.com/nishthaakalia/responsible-ai-uci-adult) · [Zenodo](https://zenodo.org/records/23959426) |
+| [**Agentic-Engineering-Ebook**](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | Contributor to *Agentic Engineering: Building Secure, Human-Centered SaaS with AI Tools*, a practical notebook-book on building multi-tenant SaaS with AI coding agents | [Repository](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) |
+
+</details>
 
 <div align="center"><img src="./assets/divider.svg" alt="" width="100%"></div>
 
